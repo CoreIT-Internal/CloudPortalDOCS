@@ -1,0 +1,19 @@
+# CoreIT Cloud Docs
+
+> Documentation for the CoreIT cloud portal: organisations, domains and DNS, e-mail security, certificates, and App Hosting, where an app built in Lovable, Cursor, Claude Code or any Git repository is built and run by the platform. Pages are available as plain Markdown under /raw/<sv|en>/<section>/<page>.md.
+
+AI agents preparing a repository for App Hosting should read "For AI agents" first and follow its rules: compare the repository with its checklist, fix what can be fixed in the repository, and report the rest to the human. Never add platform files, settings or services that page does not name.
+
+## App Hosting
+
+- [For AI agents](https://docs.coreit.cloud/raw/en/app-hosting/for-ai-agents.md): how the platform analyses, builds and runs an app, what a repository must meet (port, read-only filesystem, health check, stop signal), the frameworks it builds, and what each error code means and how to fix it
+- [För AI-agenter (svenska)](https://docs.coreit.cloud/raw/sv/app-hosting/for-ai-agenter.md): the same page in Swedish
+- [Import app](https://docs.coreit.cloud/raw/en/app-hosting/import-app.md): importing an app from a Git repository
+- [Your app](https://docs.coreit.cloud/raw/en/app-hosting/deploy-app.md): status, logs, versions, values, size and advanced settings
+- [Secrets and environments](https://docs.coreit.cloud/raw/en/app-hosting/secrets-and-environments.md): public and secret values, and which are given to the build
+- [Worker](https://docs.coreit.cloud/raw/en/app-hosting/worker.md): a background process beside the app for queues and scheduled jobs, its start command and how it switches with a new version
+
+## Optional
+
+- [Domains and publishing](https://docs.coreit.cloud/raw/en/app-hosting/domains-and-publishing.md): the app's address and custom domains
+- [App Hosting overview](https://docs.coreit.cloud/raw/en/app-hosting/overview.md)
