@@ -11,6 +11,7 @@ AI agents preparing a repository for App Hosting should read "For AI agents" fir
 - [Import app](https://docs.coreit.cloud/raw/en/app-hosting/import-app.md): importing an app from a Git repository
 - [Your app](https://docs.coreit.cloud/raw/en/app-hosting/deploy-app.md): status, logs, versions, values, size and advanced settings
 - [Secrets and environments](https://docs.coreit.cloud/raw/en/app-hosting/secrets-and-environments.md): public and secret values, and which are given to the build
+- [Worker](https://docs.coreit.cloud/raw/en/app-hosting/worker.md): a background process beside the app for queues and scheduled jobs, its start command and how it switches with a new version
 
 ## Optional
 
